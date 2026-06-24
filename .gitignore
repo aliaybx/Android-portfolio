@@ -1,0 +1,46 @@
+# Built application files
+*.apk
+*.ap_
+*.aab
+
+# Files for the ART/Dalvik VM
+*.dex
+
+# Java class files
+*.class
+
+# Generated files
+*.iml
+.gradle
+/local.properties
+/.idea
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+*.log
+*.jar
+*.war
+*.nar
+*.ear
+*.zip
+*.tar
+*.tar.gz
+*.html
+
+# Gradle
+!gradle/wrapper/gradle-wrapper.jar
+
+# Tasklist specific
+Tasklist (kOTLIN)/build/
+Tasklist (kOTLIN)/bin/
+Tasklist (kOTLIN)/logs/
+Tasklist (kOTLIN)/.gradle/
+
+# Simple Chatbot IDE files
+Simple Chatbot kotlin/.idea/
+Simple Chatbot kotlin/test/.idea/
+
+# Local configuration
+local.properties
